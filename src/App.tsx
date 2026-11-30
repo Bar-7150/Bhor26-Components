@@ -105,7 +105,7 @@ export function App() {
 
   return (
     <div ref={scrollContainerRef} className="relative h-[320vh] w-full bg-black text-white">
-      {isPreloading && <BhorPreloader durationMs={2500} onComplete={handlePreloadComplete} />}
+      {isPreloading && <BhorPreloader durationMs={4200} onComplete={handlePreloadComplete} />}
       <div className="sticky top-0 h-screen w-full overflow-hidden">
         <ButterflyStage
           videoSources={VIDEO_SOURCES}
