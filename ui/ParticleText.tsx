@@ -158,8 +158,8 @@ export function ParticleText({
         fittedSize = Math.min(height * 0.32, width * 0.27);
         octx.font = `${fontWeight} ${fittedSize}px ${fontFamily}`;
         const metrics = octx.measureText(text);
-        if (metrics.width > width * 0.68 && metrics.width > 0) {
-          fittedSize = fittedSize * ((width * 0.68) / metrics.width);
+        if (metrics.width > width * 0.74 && metrics.width > 0) {
+          fittedSize = fittedSize * ((width * 0.74) / metrics.width);
         }
         fittedSize = Math.max(84, fittedSize);
       }

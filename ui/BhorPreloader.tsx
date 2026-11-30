@@ -72,15 +72,15 @@ export function BhorPreloader({
     <div
       role="status"
       aria-live="polite"
-      aria-label="Loading Bhor"
+      aria-label="Loading Bhor 26"
       className={`fixed inset-0 z-50 bg-black transition-opacity duration-[1500ms] ease-in-out ${
         isExiting ? 'pointer-events-none opacity-0' : 'opacity-100'
       }`}
     >
-      {/* Full-screen particle canvas: particles sweep slowly from all edges to form centered ভোর */}
+      {/* Full-screen particle canvas: particles sweep slowly from all edges to form centered ভোর ২৬ */}
       <div className="pointer-events-none absolute inset-0">
         <ParticleText
-          text="ভোর"
+          text="ভোর ২৬"
           progress={rawProgress}
           centerYRatio={0.5}
           fontFamily='"Noto Serif Bengali", "Tiro Bangla", "Vrinda", serif'
